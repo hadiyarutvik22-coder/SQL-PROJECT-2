@@ -1,0 +1,3 @@
+OrderID,CustomerID,FirstName,LastName,OrderDate,TotalAmount
+101,1,John,Doe,2023-07-01,150.50
+102,2,Jane,Smith,2023-07-03,200.75
